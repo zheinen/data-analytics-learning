@@ -66,3 +66,23 @@ Microsoft Power BI Data Analyst Associate (PL-300).
 - Combined JOINs with aggregate functions, GROUP BY, HAVING, and ORDER BY.
 - Executed all exercises against the local PostgreSQL database.
 - Added exercises to sql/fundamentals/03-joins.sql.
+
+## December 2, 2026 — SQL Refresher
+
+Reviewed SQL fundamentals using the existing sales and products tables.
+
+Topics practiced:
+- INNER JOIN and LEFT JOIN behavior
+- NULL values in unmatched JOIN results
+- WHERE vs. HAVING
+- GROUP BY and aggregate functions
+- SQL clause order
+- Combining JOINs, aggregation, filtering, and sorting in a reporting query
+
+Completed a category revenue report using an INNER JOIN, SUM(), GROUP BY, HAVING, and ORDER BY.
+
+Verified results:
+- Electronics: $3,650.00
+- Accessories: $325.00
+
+Successfully filtered the report to show only categories with revenue greater than $500.
